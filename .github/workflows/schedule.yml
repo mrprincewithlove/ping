@@ -39,6 +39,10 @@ jobs:
           DEVICE_UUID: ${{ secrets.DEVICE_UUID }}
           DEVICE_HASHED: ${{ secrets.DEVICE_HASHED }}
           REQUEST_TIMEOUT_MS: ${{ secrets.REQUEST_TIMEOUT_MS }}
+          OFFUUID: ${{ secrets.OFFUUID }}
+          OFFHASHED: ${{ secrets.OFFHASHED }}
+          PACKAGE_SIGNATURE: ${{ secrets.PACKAGE_SIGNATURE }}
+          ORDERID: ${{ secrets.ORDERID }}
 
       - name: Sleep for a few seconds
         run: sleep 10s
